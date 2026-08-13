@@ -1,0 +1,630 @@
+.landingPageContainer {
+    width: 100vw;
+    min-height: 100vh;
+    background: linear-gradient(135deg, rgba(255, 120, 180, 0.9), rgba(255, 218, 90, 0.82)), url("/public/background.png") center/cover no-repeat;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.landingPageContainer nav {
+    padding-inline: 1.5rem;
+    padding-block: 1.6rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(118, 18, 74, 0.18);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+
+.landingPageContainer nav h2 {
+    font-size: 1.7rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.landingPageContainer nav .navlist {
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.landingPageContainer nav .navlist p {
+    color: #fff8ff;
+}
+
+.landingPageContainer nav .navlist div[role='button'] {
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.38);
+    border-radius: 12px;
+    padding: 0.7rem 1rem;
+}
+
+.landingMainContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem 4rem 4rem;
+    min-height: calc(100vh - 96px);
+    gap: 2rem;
+}
+
+.landingContent {
+    max-width: 560px;
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #fffafc;
+    border-radius: 999px;
+    padding: 0.45rem 0.9rem;
+    font-size: 0.82rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 1.2rem;
+}
+
+.landingMainContainer>div:nth-child(1) h1 {
+    line-height: 1.08;
+    font-size: clamp(2.7rem, 4vw, 4.6rem);
+    color: #fff9fc;
+    margin-bottom: 1rem;
+}
+
+.landingMainContainer>div:nth-child(1) p {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    color: #fff0f6;
+    line-height: 1.7;
+}
+
+.ctaRow {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.landingMainContainer>div:nth-child(1) div[role='button'] {
+    background: linear-gradient(135deg, #ffd54a, #ff9f1c);
+    width: fit-content;
+    padding: 1rem 1.5rem;
+    border-radius: 18px;
+    box-shadow: 0 12px 24px rgba(236, 118, 52, 0.28);
+}
+
+.landingMainContainer>div:nth-child(1) div[role='button'] a {
+    text-decoration: none;
+    color: #5c1234;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.secondaryButton {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    color: #fff;
+    padding: 0.95rem 1.3rem;
+    border-radius: 18px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.statsRow {
+    display: flex;
+    gap: 1.8rem;
+    margin-top: 2.2rem;
+    flex-wrap: wrap;
+}
+
+.statsRow div {
+    display: flex;
+    flex-direction: column;
+    min-width: 110px;
+}
+
+.statsRow strong {
+    font-size: 1.4rem;
+    color: #fff;
+}
+
+.statsRow span {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+}
+
+.heroVisual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 420px;
+}
+
+.heroVisual img {
+    height: 72vh;
+    width: auto;
+    filter: drop-shadow(0 18px 28px rgba(97, 16, 64, 0.25));
+    position: relative;
+    z-index: 2;
+}
+
+.floatingCard {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.22);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 16px 30px rgba(94, 22, 72, 0.15);
+    color: #fff;
+    border-radius: 16px;
+    padding: 0.8rem 1rem;
+    font-weight: 700;
+    z-index: 3;
+}
+
+.cardTop {
+    top: 10%;
+    right: 0;
+}
+
+.cardBottom {
+    bottom: 12%;
+    left: 0;
+}
+
+.dashboardShell {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fff4fa 0%, #fff9e4 100%);
+    padding: 24px;
+    color: #2b1630;
+}
+
+.dashboardHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(255, 149, 189, 0.2);
+    border-radius: 24px;
+    box-shadow: 0 12px 34px rgba(197, 74, 132, 0.08);
+    padding: 16px 22px;
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+}
+
+.brandWrap {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brandMark {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #ff4fa3 0%, #ffd54a 100%);
+    color: #fff;
+    font-weight: 800;
+}
+
+.brandWrap strong,
+.brandWrap small {
+    display: block;
+}
+
+.brandWrap small {
+    color: #7b5b71;
+}
+
+.mainNav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.navChip,
+.outlineButton,
+.primaryButton,
+.ghostButton,
+.secondaryButton,
+.miniAction,
+.actionCard button {
+    border: none;
+    border-radius: 12px;
+    padding: 0.7rem 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.navChip {
+    background: rgba(255, 255, 255, 0.45);
+    color: #4a2a42;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navChip.active {
+    background: linear-gradient(135deg, #ff4fa3 0%, #ffd54a 100%);
+    color: #fff;
+    box-shadow: 0 12px 22px rgba(255, 94, 162, 0.25);
+}
+
+.headerActions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.primaryButton,
+.miniAction,
+.actionCard button,
+.joinActions .primaryButton {
+    background: linear-gradient(135deg, #ff5ca8 0%, #ffd54a 100%);
+    color: #511b3d;
+    box-shadow: 0 12px 22px rgba(255, 94, 162, 0.2);
+}
+
+.outlineButton,
+.ghostButton {
+    background: rgba(255, 255, 255, 0.72);
+    color: #4a2a42;
+    border: 1px solid rgba(255, 143, 190, 0.25);
+}
+
+.ghostButton {
+    background: transparent;
+    border: 1px solid rgba(110, 72, 94, 0.2);
+}
+
+.primaryButton:hover,
+.outlineButton:hover,
+.ghostButton:hover,
+.navChip:hover,
+.actionCard button:hover,
+.miniAction:hover {
+    transform: translateY(-1px);
+}
+
+.dashboardContent {
+    padding-top: 28px;
+}
+
+.welcomePanel {
+    display: grid;
+    grid-template-columns: 1.3fr 0.9fr;
+    gap: 24px;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 28px;
+    padding: 30px;
+    box-shadow: 0 16px 32px rgba(105, 46, 74, 0.08);
+    border: 1px solid rgba(255, 143, 190, 0.2);
+}
+
+.introText h1 {
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    line-height: 1.1;
+    margin: 12px 0;
+    color: #2b1630;
+}
+
+.introText p {
+    color: #6a4b61;
+    font-size: 1.08rem;
+    line-height: 1.7;
+    max-width: 560px;
+}
+
+.joinCard {
+    background: linear-gradient(135deg, rgba(255, 143, 190, 0.12), rgba(255, 215, 91, 0.12));
+    border: 1px solid rgba(255, 143, 190, 0.18);
+    border-radius: 24px;
+    padding: 20px;
+}
+
+.joinCard label {
+    display: block;
+    margin-bottom: 14px;
+    color: #5a314d;
+    font-weight: 700;
+}
+
+.inputRow {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.joinActions {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+}
+
+.centerButton {
+    flex: 1;
+    min-width: 160px;
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(170px, 1fr));
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.statCard {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px 18px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(255, 143, 190, 0.16);
+}
+
+.statCard span,
+.statCard small {
+    color: #694d61;
+}
+
+.statCard strong {
+    font-size: 2rem;
+    color: #2b1630;
+}
+
+.accentPink {
+    background: linear-gradient(135deg, rgba(255, 116, 181, 0.15), rgba(255, 255, 255, 0.75));
+}
+
+.accentYellow {
+    background: linear-gradient(135deg, rgba(255, 214, 93, 0.18), rgba(255, 255, 255, 0.75));
+}
+
+.accentPurple {
+    background: linear-gradient(135deg, rgba(182, 132, 255, 0.12), rgba(255, 255, 255, 0.75));
+}
+
+.quickActions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(200px, 1fr));
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.actionCard {
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(255, 143, 190, 0.18);
+    border-radius: 24px;
+    padding: 22px 20px;
+    box-shadow: 0 14px 28px rgba(111, 57, 84, 0.06);
+}
+
+.actionIcon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    border-radius: 16px;
+    margin-bottom: 14px;
+}
+
+.actionIcon.pink {
+    background: rgba(255, 100, 173, 0.12);
+    color: #d9338a;
+}
+
+.actionIcon.yellow {
+    background: rgba(255, 202, 52, 0.18);
+    color: #bb7b00;
+}
+
+.actionIcon.purple {
+    background: rgba(143, 100, 255, 0.12);
+    color: #7444dd;
+}
+
+.actionCard h3 {
+    margin: 8px 0;
+    font-size: 1.2rem;
+}
+
+.actionCard p {
+    color: #6d5366;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.actionCard button {
+    width: 100%;
+    padding: 0.8rem 1rem;
+}
+
+.historyPage {
+    min-height: 100vh;
+    padding: 30px 24px 60px;
+    background: linear-gradient(180deg, #fff6fb 0%, #fff8df 100%);
+}
+
+.historyHeader,
+.historySummary,
+.historyList {
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.historyHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.historyTitleWrap {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.homeBackButton {
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(255, 143, 190, 0.2);
+}
+
+.historyTitleWrap h2 {
+    font-size: 2rem;
+    color: #2b1630;
+}
+
+.historyActions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.smallButton {
+    padding: 0.55rem 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.historySummary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.summaryCard {
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(255, 143, 190, 0.18);
+    border-radius: 20px;
+    padding: 22px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.summaryCard.accent {
+    background: linear-gradient(135deg, rgba(255, 197, 65, 0.2), rgba(255, 255, 255, 0.78));
+}
+
+.summaryCard span {
+    color: #6c4d60;
+}
+
+.summaryCard strong {
+    font-size: 2rem;
+    color: #2b1630;
+}
+
+.historyList {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.historyCard {
+    border-radius: 22px !important;
+    border: 1px solid rgba(255, 143, 190, 0.22) !important;
+    background: rgba(255, 255, 255, 0.8) !important;
+}
+
+.historyCardContent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.historyIconWrap {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, rgba(255, 117, 182, 0.14), rgba(255, 214, 93, 0.18));
+    color: #d9348c;
+}
+
+.historyMeta {
+    flex: 1;
+}
+
+.meetingCode {
+    font-weight: 700 !important;
+    color: #2b1630 !important;
+}
+
+.joinHistoryButton {
+    background: linear-gradient(135deg, #ff5ca8 0%, #ffd54a 100%) !important;
+    color: #4c1d3b !important;
+    font-weight: 700 !important;
+}
+
+.emptyState {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(255, 143, 190, 0.2);
+    border-radius: 24px;
+    padding: 40px 20px;
+    color: #5b3f53;
+}
+
+.emptyState h3 {
+    margin-bottom: 8px;
+}
+
+@media (max-width: 900px) {
+    .dashboardHeader,
+    .welcomePanel,
+    .historyHeader,
+    .historyCardContent {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .mainNav,
+    .headerActions,
+    .historyActions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+    .welcomePanel,
+    .statsGrid,
+    .quickActions,
+    .historySummary {
+        grid-template-columns: 1fr;
+    }
+    .inputRow {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .joinActions {
+        flex-direction: column;
+    }
+    .heroVisual,
+    .landingMainContainer {
+        min-width: unset;
+    }
+}
